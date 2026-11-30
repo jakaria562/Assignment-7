@@ -1,9 +1,11 @@
-import Image from "next/image";
+import FriendsSections from "@/components/Banner/FriendsSections";
+
 
 export default function Home() {
   return (
    <div>
-    Assignment-7
+     <FriendsSections/>
+   
    </div>
   );
 }
