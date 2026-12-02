@@ -1,6 +1,7 @@
 import FriendsCard from "@/components/Banner/FriendsCard";
 import FriendsSections from "@/components/Banner/FriendsSections";
 import { Suspense } from "react";
+import FriendsPage from "./friends/page";
 
 
 
@@ -18,7 +19,7 @@ export default function Home() {
      <Suspense fallback={<h1> <div className="flex justify-center items-center py-10">
       <div className="w-10 h-10 border-4 border-gray-300 border-t-emerald-800 rounded-full animate-spin"></div>
     </div></h1>}>
-       <FriendsCard/>
+     <FriendsPage/>
      </Suspense>
 
     </main>

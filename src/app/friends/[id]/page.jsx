@@ -1,18 +1,14 @@
-import React from 'react';
+import { Suspense } from "react";
+import FriendsDetails from "./FriendsDetails";
 
-const FriendsDetailsPage = async({params}) => {
-    const {id}=await params;
-    const res =await fetch(`http://localhost:3000/friends/${id}`);
-    const friend = await res .json();
-    // console.log(friend)
-    
-    
-    return (
-        <div>
-           <h1> Show farinds id:{id}</h1>
-           <h1>{friend.name}</h1>
-        </div>
-    );
+const FriendsDetailsPage = () => {
+  return (
+    <Suspense fallback={<h1> <div className="flex justify-center items-center py-10">
+      <div className="w-10 h-10 border-4 border-gray-300 border-t-emerald-800 rounded-full animate-spin"></div>
+    </div></h1>}>
+      <FriendsDetails />
+    </Suspense>
+  );
 };
 
 export default FriendsDetailsPage;
