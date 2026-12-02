@@ -4,9 +4,9 @@ import React from 'react';
 const FriendsSections = () => {
     return (
         <div>
-              <section className="min-h-screen bg-slate-50 px-4 py-12">
+              <section className="bg-slate-50 px-5 sm:px-8 lg:px-10 pt-4 pb-15">
 
-      <div className="max-w-6xl mx-auto text-center">
+      <div className="max-w-5xl mx-auto text-center">
 
         <h1 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-800">
           Friends to keep close in your life

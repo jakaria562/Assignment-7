@@ -1,0 +1,147 @@
+
+[
+  {
+    "id": 1,
+    "name": "David Kim",
+    "picture": "https://i.pravatar.cc/150?img=12",
+    "email": "david.kim@example.com",
+    "days_since_contact": 62,
+    "status": "almost-due",
+    "tags": ["work"],
+    "bio": "Met at a professional networking event.",
+    "goal": 14,
+    "next_due_date": "2026-12-05"
+  },
+  {
+    "id": 2,
+    "name": "Emma Wilson",
+    "picture": "https://i.pravatar.cc/150?img=47",
+    "email": "emma.wilson@example.com",
+    "days_since_contact": 62,
+    "status": "overdue",
+    "tags": ["family"],
+    "bio": "A close family friend who always supports me.",
+    "goal": 14,
+    "next_due_date": "2026-10-20"
+  },
+  {
+    "id": 3,
+    "name": "Lisa Nakamura",
+    "picture": "https://i.pravatar.cc/150?img=44",
+    "email": "lisa.nakamura@example.com",
+    "days_since_contact": 62,
+    "status": "overdue",
+    "tags": ["work"],
+    "bio": "Former colleague and a good professional friend.",
+    "goal": 14,
+    "next_due_date": "2026-10-15"
+  },
+  {
+    "id": 4,
+    "name": "James Wright",
+    "picture": "https://i.pravatar.cc/150?img=60",
+    "email": "james.wright@example.com",
+    "days_since_contact": 62,
+    "status": "overdue",
+    "tags": ["hobby", "travel"],
+    "bio": "We enjoy traveling and exploring new places together.",
+    "goal": 14,
+    "next_due_date": "2026-10-18"
+  },
+  {
+    "id": 5,
+    "name": "Sophia Miller",
+    "picture": "https://i.pravatar.cc/150?img=49",
+    "email": "sophia.miller@example.com",
+    "days_since_contact": 62,
+    "status": "overdue",
+    "tags": ["work"],
+    "bio": "A creative friend from my previous workplace.",
+    "goal": 14,
+    "next_due_date": "2026-10-12"
+  },
+  {
+    "id": 6,
+    "name": "Oliver Brown",
+    "picture": "https://i.pravatar.cc/150?img=11",
+    "email": "oliver.brown@example.com",
+    "days_since_contact": 62,
+    "status": "on-track",
+    "tags": ["family"],
+    "bio": "A childhood friend who feels like family.",
+    "goal": 90,
+    "next_due_date": "2026-12-15"
+  },
+  {
+    "id": 7,
+    "name": "Mia Anderson",
+    "picture": "https://i.pravatar.cc/150?img=45",
+    "email": "mia.anderson@example.com",
+    "days_since_contact": 62,
+    "status": "on-track",
+    "tags": ["work"],
+    "bio": "A supportive friend from my university days.",
+    "goal": 90,
+    "next_due_date": "2026-12-20"
+  },
+  {
+    "id": 8,
+    "name": "Daniel Garcia",
+    "picture": "https://i.pravatar.cc/150?img=15",
+    "email": "daniel.garcia@example.com",
+    "days_since_contact": 62,
+    "status": "almost-due",
+    "tags": ["hobby", "travel"],
+    "bio": "We share an interest in photography and traveling.",
+    "goal": 30,
+    "next_due_date": "2026-12-02"
+  },
+  {
+    "id": 9,
+    "name": "Ava Thompson",
+    "picture": "https://i.pravatar.cc/150?img=32",
+    "email": "ava.thompson@example.com",
+    "days_since_contact": 62,
+    "status": "almost-due",
+    "tags": ["family"],
+    "bio": "A family friend who loves spending time together.",
+    "goal": 30,
+    "next_due_date": "2026-12-03"
+  },
+  {
+    "id": 10,
+    "name": "Noah Wilson",
+    "picture": "https://i.pravatar.cc/150?img=68",
+    "email": "noah.wilson@example.com",
+    "days_since_contact": 62,
+    "status": "overdue",
+    "tags": ["work"],
+    "bio": "A former teammate and a great friend.",
+    "goal": 14,
+    "next_due_date": "2026-10-10"
+  },
+  {
+    "id": 11,
+    "name": "Isabella Lee",
+    "picture": "https://i.pravatar.cc/150?img=25",
+    "email": "isabella.lee@example.com",
+    "days_since_contact": 62,
+    "status": "overdue",
+    "tags": ["hobby"],
+    "bio": "We met through a shared interest in music.",
+    "goal": 14,
+    "next_due_date": "2026-10-08"
+  },
+  {
+    "id": 12,
+    "name": "Ethan Martin",
+    "picture": "https://i.pravatar.cc/150?img=13",
+    "email": "ethan.martin@example.com",
+    "days_since_contact": 62,
+    "status": "on-track",
+    "tags": ["hobby", "travel"],
+    "bio": "A good friend who enjoys outdoor adventures.",
+    "goal": 90,
+    "next_due_date": "2026-12-25"
+  }
+]
