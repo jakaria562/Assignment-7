@@ -1,16 +1,13 @@
-import React from 'react';
+
+import TimelineClient from "./TimelineClient";
+
 export const metadata = {
- 
-  title: "Timeline page",};
+  title: "Timeline | KeenKeeper",
+  description: "Your interaction history",
+};
 
 const TimeLine = () => {
-    return (
-        <div>
-            <h2 className='text-5xl'>
-                This is time line page
-            </h2>
-        </div>
-    );
+  return <TimelineClient />;
 };
 
 export default TimeLine;
