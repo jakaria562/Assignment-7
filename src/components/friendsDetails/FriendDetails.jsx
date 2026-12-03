@@ -132,15 +132,15 @@ const FriendDetails = ({ friend }) => {
 
 
           <button className="w-full bg-white border border-gray-100 shadow-sm rounded-md py-2 text-xs hover:bg-gray-100">
-            ◷ &nbsp; Snooze 2 Weeks
+             &nbsp; Snooze 2 Weeks
           </button>
 
           <button className="w-full bg-white border border-gray-100 shadow-sm rounded-md py-2 text-xs hover:bg-gray-100">
-            ▣ &nbsp; Archive
+            &nbsp; Archive
           </button>
 
           <button className="w-full bg-white border border-gray-100 shadow-sm rounded-md py-2 text-xs text-red-500 hover:bg-red-50">
-            ♜ &nbsp; Delete
+             &nbsp; Delete
           </button>
 
         </div>
