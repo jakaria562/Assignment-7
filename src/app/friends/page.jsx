@@ -3,7 +3,7 @@ import FriendCard from '@/components/Banner/FriendCard';
 import React from 'react';
 
 const FriendsPage =async () => {
-    const res = await fetch("http://localhost:3000/data.json");
+    const res = await fetch("http://localhost:3000/data.json",{cache:"no-store"});
 
   const friends = await res.json();
     return (
